@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "desat",
+	"version": "${version}",
+	"name": "Desat",
+	"description": "Selective desaturation for Minecraft. Mutes the world, keeps ores readable, works with Iris.",
+	"authors": [
+		"Suiyun"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.suiyun.desat.DesatClient"
+		],
+		"modmenu": [
+			"com.suiyun.desat.DesatModMenu"
+		]
+	},
+	"mixins": [
+		{
+			"config": "desat.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"recommends": {
+		"modmenu": "*",
+		"cloth-config": "*"
+	},
+	"icon": "assets/desat/icon.png"
+}
